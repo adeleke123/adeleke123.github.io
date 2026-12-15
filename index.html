@@ -16,7 +16,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="theme-color" content="#9a6a2a">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=7">
   <script>
     (function () {
       var t = null;
@@ -50,8 +50,8 @@
     <section id="about" class="wrap hero">
       <div class="avatar" aria-hidden="true">
         <span>MA</span>
-        <!-- Put your photo in this folder as photo.jpg (square, at least 600x600) -->
-        <img src="photo.jpg" alt="Portrait of Bakare Muideen Adeleke" onerror="this.remove()">
+        <!-- Put your photo in this folder named photo.jpg (square, at least 600x600). photo.jpeg, photo.jfif and photo.png also work -->
+        <img id="photo" alt="Portrait of Bakare Muideen Adeleke">
       </div>
       <div class="bio">
         <p>I am a systems software engineer with over seven years of experience at the physical and low-level compute layer. My foundation in mission-critical financial infrastructure (<a href="#background">ATM systems engineering</a>) gives me a deep focus on fail-safe design, hardware reliability and component diagnostics.</p>
@@ -376,6 +376,6 @@
     <div class="wrap">© <span id="year">2026</span> Bakare Muideen Adeleke</div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

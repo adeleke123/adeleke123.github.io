@@ -130,3 +130,8 @@ details[open] summary::before { content: "– "; }
 .btn:hover { text-decoration: none; background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .btn.primary { background: var(--accent); color: var(--bg); }
 .btn.primary:hover { background: var(--accent-soft); }
+
+/* Details bullets: always normal sentences, whatever the parent layout */
+.timeline .bullets { display: block; }
+.timeline .bullets > li { display: list-item; grid-template-columns: none; margin: 0 0 4px; position: static; }
+.timeline details { display: block; }
