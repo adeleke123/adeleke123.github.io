@@ -63,7 +63,7 @@ h2 { font-size: 2rem; margin: 0 0 56px; line-height: 1.2; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
 .colhead { font-size: 1.35rem; padding-bottom: 14px; border-bottom: 2px solid var(--accent); margin: 0 0 32px; }
 
-.timeline li { position: relative; display: grid; grid-template-columns: 26px minmax(0,1fr); gap: 12px; margin-bottom: 36px; }
+.timeline > li { position: relative; display: grid; grid-template-columns: 26px minmax(0,1fr); gap: 12px; margin-bottom: 36px; }
 .mark { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--accent); margin-top: 5px; position: relative; }
 .done .mark { background: var(--accent); }
 .done .mark::after {
@@ -123,3 +123,10 @@ details[open] summary::before { content: "– "; }
 .colhead.second { margin-top: 56px; }
 .plain li { margin-bottom: 16px; }
 .entries .byline { max-width: 70ch; }
+
+/* CV buttons */
+.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.btn { display: inline-block; padding: 10px 22px; border-radius: 8px; border: 1px solid var(--accent); color: var(--accent); font-weight: 500; font-size: .98rem; }
+.btn:hover { text-decoration: none; background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.btn.primary { background: var(--accent); color: var(--bg); }
+.btn.primary:hover { background: var(--accent-soft); }
