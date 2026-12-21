@@ -12,7 +12,8 @@
 (function () {
   var img = document.getElementById('photo');
   if (!img) return;
-  var names = ['photo.jpg', 'photo.jpeg', 'photo.jfif', 'photo.jpg.jfif', 'photo.png', 'photo.webp'];
+  var names = ['photo.jpg', 'photo.jpeg', 'photo.jfif', 'photo.jpg.jfif', 'photo.png', 'photo.webp',
+    'photo.jpg/photo.jpg', 'photo.jpg/photo.jpeg', 'photo.jpg/photo.jfif', 'photo.jpg/photo.jpg.jfif', 'photo.jpg/photo.png'];
   var i = 0;
   img.onerror = function () {
     i += 1;
